@@ -1,9 +1,9 @@
 ---
 theme: default
-title: Booster 2026
+title: Bearingpoint - Dataplattform
 titleTemplate: '%s'
 info: |
-  ## Booster 2026
+  ## Bearingpoint - Dataplattform
   Presentasjon
 author: Louis
 keywords: booster, presentasjon
@@ -25,331 +25,42 @@ fonts:
 
 <!-- Slide 1: Cover -->
 
-::logo::
-<div class="flex justify-center">
-  <h1 class="text-6xl font-black">🚀</h1>
-</div>
-
 ::default::
-<h1 class="text-5xl font-black mt-4">Booster 2026</h1>
-<p class="text-xl mt-2" style="color: var(--nais-text-secondary)">There is more to life than KPIs!</p>
-<p class="text-xl mt-2" style="color: var(--nais-text-secondary)">Louis Dieffenthaler, Head of Platform in Nav</p>
+<h1 class="text-4xl font-black mt-4">Slik tenker vi endringsdyktighet på plattformen(e)</h1>
+<p class="text-xl mt-4" style="color: var(--nais-text-secondary)">9. juni 2026</p>
+<p class="text-xl mt-2" style="color: var(--nais-text-secondary)">Louis Dieffenthaler, seksjonsleder Plattform i Nav</p>
 
 ---
 layout: default
 ---
 
-<!-- Slide 2: Intro -->
+<!-- Slide 2: Innholdsfortegnelse -->
 
 ::header::
-<h1 class="text-3xl font-bold">About expectations</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex justify-center mt-6">
-  <ul class="text-lg" style="max-width: 700px; color: var(--nais-text-secondary); list-style: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
-    <li v-click>The things we talk about are my own experiences and reflections</li>
-    <li v-click>Your context is different from mine</li>
-    <p v-click> -> Do not view this as a blueprint :)</p>
-    <p></p>
-    <li v-click>Also, Hans Kristian provided the template for the presentation. Thank you!</li>
-  </ul>
-</div>
-
----
-layout: default
----
-
-<!-- Slide 2: Intro -->
-
-::header::
-<h1 class="text-3xl font-bold">Spoiler: What my message is</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex justify-center mt-6">
-  <div style="max-width: 700px; color: var(--nais-text-secondary); display: flex; flex-direction: column; gap: 1rem;">
-    <p v-click class="text-lg">Everything you as a leader achieve is an <b>indirect</b> effect. You do not achieve anything directly.</p>
-    <p v-click class="text-lg">You should spend more time together with the teams. And that means going out of your comfort zone.</p>
-    <p v-click class="text-lg">Do so, and you will:</p>
-    <ul class="text-lg" style="list-style: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
-      <li v-click>Earn trust</li>
-      <li v-click>Help the teams with stuff that really matters</li>
-      <li v-click>Have more fun because well-being(<img src="/logos/intellij.svg" style="display:inline;height:1.2em;vertical-align:middle;" />) > well-being(<img src="/logos/powerpoint.svg" style="display:inline;height:1.2em;vertical-align:middle;" />) :)</li>
-    </ul>
-  </div>
-</div>
-
-
----
-layout: default
----
-
-<!-- Slide 3: Agenda -->
-
-::header::
-<h1 class="text-3xl font-bold">Agenda</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex justify-center mt-6">
-  <div class="grid grid-cols-3 gap-5" style="max-width: 900px; width: 100%;">
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6">
-      <div class="icon-badge accent">
-        <span class="i-carbon-presentation-file text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why do we have platforms?</h3>
-      <p class="text-xs mt-2" style="color: var(--nais-text-secondary);">About Nav, the product teams and how the platforms help</p>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6">
-      <div class="icon-badge blue">
-        <span class="i-carbon-code text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why talk about trust?</h3>
-      <p class="text-xs mt-2" style="color: var(--nais-text-secondary);">What is it, really? And why care? </p>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6">
-      <div class="icon-badge green">
-        <span class="i-carbon-chat text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">How I *try* to earn trust</h3>
-      <p class="text-xs mt-2" style="color: var(--nais-text-secondary);"> Being present and humble, but also bringing my perspective and views </p>
-    </div>
-  </div>
-</div>
-
----
-layout: default
----
-
-::default::
-<div class="flex justify-center items-center h-full">
-  <div class="grid grid-cols-3 gap-5" style="max-width: 900px; width: 100%;">
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 1;">
-      <div class="icon-badge accent">
-        <span class="i-carbon-presentation-file text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why do we have platforms?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge blue">
-        <span class="i-carbon-code text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why talk about trust?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge green">
-        <span class="i-carbon-chat text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">How I *try* to earn trust</h3>
-    </div>
-  </div>
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">The purpose of Nav</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex justify-center items-center gap-16 mt-8">
-  <div v-click class="flex flex-col items-center">
-    <img src="/images/need-money.svg" style="height: 240px;" />
-  </div>
-  <div v-click class="flex flex-col items-center">
-    <img src="/images/need-job.svg" style="height: 240px;" />
-  </div>
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">...achieved by 100+ product teams</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex items-start justify-center mt-4 gap-12">
-  <CycleRing color="#3b82f6" id="product" />
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">...powered by the platforms</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex items-start justify-center mt-4 gap-12">
-  <CycleRing color="#10b981" id="platform" />
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">Teams and platforms </h1>
-<div class="gradient-bar"></div>
-
-::default::
-<MissionStack />
-
----
-layout: quote
----
-
-# The stuff is complex
-
----
-layout: quote
----
-
-# ...and uncertain
-
----
-layout: quote
----
-
-# You want to hire smarter people than you
-
-— Someone at LinkedIn (I assume)
-
-
----
-layout: default
----
-
-::default::
-<div class="flex justify-center items-center h-full">
-  <div class="grid grid-cols-3 gap-5" style="max-width: 900px; width: 100%;">
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge accent">
-        <span class="i-carbon-presentation-file text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why do we have platforms?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 1;">
-      <div class="icon-badge blue">
-        <span class="i-carbon-code text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why talk about trust?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge green">
-        <span class="i-carbon-chat text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">How I *try* to earn trust</h3>
-    </div>
-  </div>
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">What is trust, really?</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex flex-col items-center mt-8 gap-6">
-  <div class="flex items-center gap-8">
-    <div v-click class="nais-card flex flex-col items-center text-center px-8 py-6" style="min-width: 200px;">
-      <div style="font-size: 2.5rem;">❤️</div>
-      <h3 class="text-lg font-bold mt-3">Intention</h3>
-      <p class="text-sm mt-2" style="color: var(--nais-text-secondary);">Do you want to achieve the same thing as me?</p>
-    </div>
-    <div v-click class="text-3xl font-bold" style="color: var(--nais-text-secondary);">×</div>
-    <div v-click class="nais-card flex flex-col items-center text-center px-8 py-6" style="min-width: 200px;">
-      <div style="font-size: 2.5rem;">🛠️</div>
-      <h3 class="text-lg font-bold mt-3">Skill</h3>
-      <p class="text-sm mt-2" style="color: var(--nais-text-secondary);">Are you able to achieve that?</p>
-    </div>
-  </div>
-  </div>
-
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">Do I trust you? It depends</h1>
+<h1 class="text-3xl font-bold">Innhold</h1>
 <div class="gradient-bar"></div>
 
 ::default::
 <div class="flex justify-center mt-8">
-  <table style="border-collapse: collapse; max-width: 700px; width: 100%; font-size: 1rem;">
-    <thead>
-      <tr>
-        <th style="padding: 0.75rem 1.25rem; border-bottom: 2px solid var(--nais-border);"></th>
-        <th style="padding: 0.75rem 1.25rem; border-bottom: 2px solid var(--nais-border); text-align: center;">❤️ Intention</th>
-        <th style="padding: 0.75rem 1.25rem; border-bottom: 2px solid var(--nais-border); text-align: center;">🛠️ Ability</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); color: var(--nais-text-secondary);">To fly me back to Oslo</td>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); text-align: center; font-size: 1.5rem;">✅</td>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); text-align: center; font-size: 1.5rem;">❌</td>
-      </tr>
-      <tr>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); color: var(--nais-text-secondary);">To set policies in our GCP-organization</td>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); text-align: center; font-size: 1.5rem;">✅</td>
-        <td v-click style="padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--nais-border); text-align: center; font-size: 1.5rem;">✅</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
----
-layout: default
----
-
-::header::
-<h1 class="text-3xl font-bold">Is trust so important?</h1>
-<div class="gradient-bar"></div>
-
-::default::
-<div class="flex justify-center mt-4">
-  <div class="flex flex-col items-center" style="max-width: 700px; width: 100%; gap: 0;">
-    <div class="flex gap-3" style="width: 100%;">
-      <div style="flex: 1; background: #ecfdf5; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👷 👷</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Team A</span>
-      </div>
-      <div style="flex: 1; background: #ecfdf5; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👷 👷 👷</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Team B</span>
-      </div>
-      <div style="flex: 1; background: #ecfdf5; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👷 👷</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Team C</span>
-      </div>
+  <div class="flex items-center gap-0" style="max-width: 800px; width: 100%;">
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">1</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva er Nav og hvorfor<br/>har vi plattformer?</p>
     </div>
-    <div class="flex" style="width: 100%;">
-      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; padding: 0.5rem 0;">
-        <span style="color: var(--nais-border); font-size: 1rem;">⬆️</span>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">instructions</span>
-        <span class="text-xs mt-1" style="color: var(--nais-text-secondary); font-style: italic;">"communicated and understood"</span>
-      </div>
-      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; padding: 0.5rem 0;">
-        <span style="color: var(--nais-border); font-size: 1rem;">⬇️</span>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">output (KPIs)</span>
-        <span class="text-xs mt-1" style="color: var(--nais-text-secondary); font-style: italic;">"what they built solved the problems"</span>
-      </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">2</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan ser<br/>dataplattformen ut?</p>
     </div>
-    <div style="background: #eff6ff; border: 1px solid var(--nais-border); border-radius: 0.75rem; padding: 0.75rem 1.5rem; width: 100%; text-align: center;">
-      <div style="font-size: 1.5rem;">🧑‍💼</div>
-      <h3 class="text-sm font-bold mt-1">Leader</h3>
-      <span class="text-xs" style="color: var(--nais-text-secondary); font-style: italic;">"knows everything"</span>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">3</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva tror vi på?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">4</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan kommer<br/>vi oss dit?</p>
     </div>
   </div>
 </div>
@@ -358,222 +69,737 @@ layout: default
 layout: default
 ---
 
+<!-- Slide 2: Derfor har vi Nav -->
+
 ::header::
-<h1 class="text-3xl font-bold">In reality</h1>
+<h1 class="text-3xl font-bold">Derfor har vi Nav</h1>
 <div class="gradient-bar"></div>
 
 ::default::
-<div class="flex justify-center mt-2">
-  <div class="flex flex-col items-center" style="max-width: 820px; width: 100%; gap: 0;">
-    <div class="flex gap-3 flex-wrap justify-center" style="width: 100%; padding-bottom: 1.5rem;">
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👩‍💻</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Developer</span>
+<div class="flex flex-col items-center mt-4 gap-4">
+  <!-- Samfunnsoppdraget -->
+  <div class="flex flex-col items-center">
+    <div class="text-5xl">❤️</div>
+    <p class="text-lg font-bold mt-2">Samfunnsoppdraget</p>
+  </div>
+
+  <div class="text-2xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Produktteam -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-2 flex-wrap justify-center" style="max-width: 700px;">
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dagpenger</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Hotsak</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Bømansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Sykmelding</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Skjansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Helved</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Flex</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Modia</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Tpts</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dolly</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Helse</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Pensjon</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Speil</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Oasis</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Kelvin</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Aura</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Fager</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Digisos</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Tiltak</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">... +80 til</div>
+    </div>
+    <p class="text-sm mt-2 font-semibold" style="color: var(--nais-text-secondary)">~100 produktteam som løser samfunnsoppdraget</p>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 3: Hvorfor plattformer -->
+
+::header::
+<h1 class="text-3xl font-bold">Derfor har vi plattformer</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex flex-col items-center mt-4 gap-4 mb-8">
+  <!-- Samfunnsoppdraget -->
+  <div class="flex flex-col items-center">
+    <div class="text-5xl">❤️</div>
+    <p class="text-lg font-bold mt-2">Samfunnsoppdraget</p>
+  </div>
+
+  <div class="text-2xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Produktteam -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-2 flex-wrap justify-center" style="max-width: 700px;">
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dagpenger</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Hotsak</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Bømansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Sykmelding</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Skjansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Helved</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Flex</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Modia</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Tpts</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dolly</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Helse</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Pensjon</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Speil</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Oasis</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Kelvin</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Aura</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Fager</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Digisos</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Tiltak</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">... +80 til</div>
+    </div>
+    <p class="text-sm mt-2 font-semibold" style="color: var(--nais-text-secondary)">~100 produktteam som løser samfunnsoppdraget</p>
+  </div>
+
+  <div class="text-2xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Plattformteam -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-4 justify-center">
+      <div class="px-4 py-2 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Nais</div>
+      <div class="px-4 py-2 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Dataplattform</div>
+      <div class="px-4 py-2 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Platforce</div>
+    </div>
+    <p class="text-sm mt-2 font-semibold" style="color: var(--nais-text-secondary)">3 plattformteam som hjelper teamene å lykkes</p>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 4: Leverandører -->
+
+::header::
+<h1 class="text-3xl font-bold">...og plattformene begynner ikke fra scratch</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex flex-col items-center mt-2 gap-2">
+  <!-- Samfunnsoppdraget -->
+  <div class="flex flex-col items-center">
+    <div class="text-4xl">❤️</div>
+    <p class="text-sm font-bold mt-1">Samfunnsoppdraget</p>
+  </div>
+
+  <div class="text-xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Produktteam -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-1 flex-wrap justify-center" style="max-width: 700px;">
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dagpenger</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Hotsak</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Bømansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Sykmelding</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Skjansen</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Helved</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Flex</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Modia</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Tpts</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">Dolly</div>
+      <div class="px-2 py-1 rounded bg-blue-100 text-blue-800 text-xs font-medium">... +90 til</div>
+    </div>
+    <p class="text-xs mt-1 font-semibold" style="color: var(--nais-text-secondary)">~100 produktteam</p>
+  </div>
+
+  <div class="text-xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Plattformteam -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-3 justify-center">
+      <div class="px-3 py-1 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Nais</div>
+      <div class="px-3 py-1 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Dataplattform</div>
+      <div class="px-3 py-1 rounded-lg bg-green-100 text-green-800 text-sm font-bold">Platforce</div>
+    </div>
+  </div>
+
+  <div class="text-xl" style="color: var(--nais-text-secondary)">⬇️</div>
+
+  <!-- Leverandører -->
+  <div class="flex flex-col items-center">
+    <div class="flex gap-2 flex-wrap justify-center" style="max-width: 700px;">
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/googlecloud" class="h-4 w-4" /> Google Cloud</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1">☸️ Kubernetes</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/googlebigquery" class="h-4 w-4" /> BigQuery</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/oracle" class="h-4 w-4" /> Oracle</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1">❄️ Snowflake</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/salesforce" class="h-4 w-4" /> Salesforce</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/postgresql" class="h-4 w-4" /> PostgreSQL</div>
+      <div class="px-2 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-bold flex items-center gap-1"><img src="https://cdn.simpleicons.org/apachekafka" class="h-4 w-4" /> Kafka</div>
+    </div>
+    <p class="text-xs mt-1 font-semibold" style="color: var(--nais-text-secondary)">Leverandører og teknologi</p>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 6: Innholdsfortegnelse - del 2 -->
+
+::header::
+<h1 class="text-3xl font-bold">Innhold</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-center mt-8">
+  <div class="flex items-center gap-0" style="max-width: 800px; width: 100%;">
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">1</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva er Nav og hvorfor<br/>har vi plattformer?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">2</div>
+      <p class="text-sm font-bold mt-2 text-center">Hvordan ser<br/>dataplattformen ut?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">3</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva tror vi på?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">4</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan kommer<br/>vi oss dit?</p>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 7: Teknologilandskap -->
+
+::header::
+<h1 class="text-3xl font-bold">Vi har en del verktøy</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-between items-center mt-8 px-12">
+  <!-- Venstre klynge -->
+  <div class="flex flex-wrap gap-4 items-center justify-center" style="max-width: 300px;">
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.simpleicons.org/metabase" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Metabase</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.simpleicons.org/googlebigquery" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">BigQuery</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.simpleicons.org/apacheairflow" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Airflow</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <div class="h-10 w-10 rounded bg-purple-600 text-white flex items-center justify-center font-bold text-xs">soda</div>
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Soda.io</span>
+    </div>
+  </div>
+
+  <!-- Høyre klynge -->
+  <div class="flex flex-wrap gap-4 items-center justify-center" style="max-width: 350px;">
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.simpleicons.org/microstrategy" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">MicroStrategy</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.simpleicons.org/sap" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">SAP BO</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <div class="h-10 w-10 rounded bg-orange-500 text-white flex items-center justify-center font-bold text-xs">INF</div>
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Informatica</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" class="h-10 w-10 object-contain" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Tableau</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="h-10 w-10" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">Oracle</span>
+    </div>
+    <div class="flex flex-col items-center gap-1">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="h-10 w-10 object-contain" />
+      <span class="text-xs" style="color: var(--nais-text-secondary)">IBM</span>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 8: Teknologier med brukergrupper -->
+
+::header::
+<h1 class="text-3xl font-bold">...og forskjellige brukergrupper</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-between items-start mt-6 px-12">
+  <!-- Venstre klynge -->
+  <div class="flex flex-col items-center gap-4" style="max-width: 300px;">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👩‍💻 Produktteam</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👨‍🔬 Data Scientists</span>
+    </div>
+    <div class="flex flex-wrap gap-4 items-center justify-center">
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/metabase" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Metabase</span>
       </div>
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👨‍🎨</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Designer</span>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/googlebigquery" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">BigQuery</span>
       </div>
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">📊</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Analyst</span>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/apacheairflow" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Airflow</span>
       </div>
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">🧬</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Data scientist</span>
-      </div>
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">🔧</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Data engineer</span>
-      </div>
-      <div style="background: #eff6ff; border: 1px solid var(--nais-border); padding: 0.5rem 0.75rem; border-radius: 0.5rem; text-align: center;">
-        <div style="font-size: 1.2rem;">👩‍💼</div>
-        <span class="text-xs" style="color: var(--nais-text-secondary);">Product mgr</span>
-      </div>
-      <div style="padding: 0.5rem 0.5rem; display: flex; align-items: center;">
-        <span class="text-lg font-bold" style="color: var(--nais-text-secondary);">…</span>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-10 w-10 rounded bg-purple-600 text-white flex items-center justify-center font-bold text-xs">soda</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Soda.io</span>
       </div>
     </div>
-    <div class="flex justify-center" style="z-index: 3; margin: -0.25rem 0;">
-      <div class="i-carbon-arrow-down text-xl" style="color: #3b82f6"></div>
+  </div>
+
+  <!-- Midten: Data Engineers -->
+  <div class="flex flex-col items-center justify-center">
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧑‍🔧 Data Engineers</span>
+  </div>
+
+  <!-- Høyre klynge -->
+  <div class="flex flex-col items-center gap-4" style="max-width: 350px;">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">📊 Analytikere</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👔 Ledere</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧮 Controllere</span>
     </div>
-    <div class="platform-group" style="width: 100%;">
-      <div class="flex gap-3" style="width: 100%;">
-        <div style="flex: 1; background: #ecfdf5; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem;">
-          <h3 class="text-sm font-bold" style="color: #10b981">
-            <img src="/logos/nais.svg" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;" />
-            Nais
-          </h3>
-          <div style="font-size: 0.9rem; margin-top: 0.25rem;">👩‍💻 👨‍💻 👩‍💻 👨‍💻</div>
-          <div class="flex items-center gap-2 mt-2">
-            <div class="tech-pill green"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" style="width: 16px; height: 16px" title="Kubernetes" /></div>
-            <div class="tech-pill green"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" style="width: 16px; height: 16px" title="Postgres" /></div>
-            <div class="tech-pill green"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" style="width: 16px; height: 16px" title="Kafka" /></div>
-            <span class="text-xs" style="color: var(--nais-text-secondary)">…</span>
-          </div>
+    <div class="flex flex-wrap gap-4 items-center justify-center">
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/microstrategy" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">MicroStrategy</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/sap" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">SAP BO</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-10 w-10 rounded bg-orange-500 text-white flex items-center justify-center font-bold text-xs">INF</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Informatica</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" class="h-10 w-10 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Tableau</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="h-10 w-10" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Oracle</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="h-10 w-10 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">IBM</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 9: Plattformteam i ulike avdelinger -->
+
+::header::
+<h1 class="text-3xl font-bold">Tidligere: Satt på hver vår tue</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-between items-start mt-6 px-8">
+  <!-- Venstre -->
+  <div class="flex flex-col items-center gap-3" style="max-width: 320px;">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👩‍💻 Produktteam</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👨‍🔬 Data Scientists</span>
+    </div>
+    <div class="flex flex-col items-center gap-3 p-4 rounded-xl border border-dashed border-blue-300">
+      <div class="flex flex-wrap gap-3 items-center justify-center">
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.simpleicons.org/metabase" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Metabase</span>
         </div>
-        <div style="flex: 1; background: #f5f3ff; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem;">
-          <h3 class="text-sm font-bold" style="color: #8b5cf6">Data platform</h3>
-          <div style="font-size: 0.9rem; margin-top: 0.25rem;">👨‍💻 👩‍💻 👨‍💻</div>
-          <div class="flex items-center gap-2 mt-2">
-            <div class="tech-pill purple"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" style="width: 16px; height: 16px" title="BigQuery" /></div>
-            <div class="tech-pill purple"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" style="width: 16px; height: 16px" title="Airflow" /></div>
-            <span class="text-xs" style="color: var(--nais-text-secondary)">…</span>
-          </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.simpleicons.org/googlebigquery" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">BigQuery</span>
         </div>
-        <div style="flex: 1; background: #fffbeb; border: 1px solid var(--nais-border); padding: 0.75rem 1rem; border-radius: 0.5rem;">
-          <h3 class="text-sm font-bold" style="color: #f59e0b">Platforce</h3>
-          <div style="font-size: 0.9rem; margin-top: 0.25rem;">👩‍💻 👨‍💻</div>
-          <div class="flex items-center gap-2 mt-2">
-            <div class="tech-pill amber"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" style="width: 16px; height: 16px" title="Salesforce" /></div>
-            <span class="text-xs" style="color: var(--nais-text-secondary)">…</span>
-          </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.simpleicons.org/apacheairflow" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Airflow</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <div class="h-8 w-8 rounded bg-purple-600 text-white flex items-center justify-center font-bold text-xs">soda</div>
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Soda.io</span>
         </div>
       </div>
+      <div class="px-3 py-1 rounded-lg bg-green-100 text-green-800 text-sm font-bold mt-1">NADA</div>
     </div>
-    <div class="flex justify-center" style="z-index: 3; margin: -0.25rem 0;">
+  </div>
+
+  <!-- Midten: Data Engineers -->
+  <div class="flex flex-col items-center justify-center mt-12">
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧑‍🔧 Data Engineers</span>
+  </div>
+
+  <!-- Høyre -->
+  <div class="flex flex-col items-center gap-3" style="max-width: 350px;">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">📊 Analytikere</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👔 Ledere</span>
+      <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧮 Controllere</span>
     </div>
-    <div class="flex flex-col items-center gap-1" style="padding: 0.75rem 1.5rem;">
-      <div style="font-size: 2rem">🤔</div>
-      <h3 class="text-sm font-bold" style="color: var(--nais-text-secondary)">Louis</h3>
+    <div class="flex flex-col items-center gap-3 p-4 rounded-xl border border-dashed border-orange-300">
+      <div class="flex flex-wrap gap-3 items-center justify-center">
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.simpleicons.org/microstrategy" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">MicroStrategy</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.simpleicons.org/sap" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">SAP BO</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <div class="h-8 w-8 rounded bg-orange-500 text-white flex items-center justify-center font-bold text-xs">INF</div>
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Informatica</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" class="h-8 w-8 object-contain" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Tableau</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="h-8 w-8" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">Oracle</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="h-8 w-8 object-contain" />
+          <span class="text-xs" style="color: var(--nais-text-secondary)">IBM</span>
+        </div>
+      </div>
+      <div class="px-3 py-1 rounded-lg bg-green-100 text-green-800 text-sm font-bold mt-1">Analytisk Plattform</div>
     </div>
   </div>
 </div>
 
 ---
-layout: quote
----
-
-# You need to trust the smart people!
-
----
-layout: quote
----
-
-# ...and...
-
----
-layout: quote
----
-
-# ...YOU need to earn their trust!
-
-
----
 layout: default
 ---
 
-::default::
-<div class="flex justify-center items-center h-full">
-  <div class="grid grid-cols-3 gap-5" style="max-width: 900px; width: 100%;">
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge accent">
-        <span class="i-carbon-presentation-file text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why do we have platforms?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 0.3;">
-      <div class="icon-badge blue">
-        <span class="i-carbon-code text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">Why talk about trust?</h3>
-    </div>
-    <div class="nais-card flex flex-col items-center text-center px-5 py-6" style="opacity: 1;">
-      <div class="icon-badge green">
-        <span class="i-carbon-chat text-xl"></span>
-      </div>
-      <h3 class="text-base font-bold mt-3">How I *try* to earn trust</h3>
-    </div>
-  </div>
-</div>
-
-
----
-layout: default
----
+<!-- Slide 10: Samlet dataplattform -->
 
 ::header::
-<h1 class="text-3xl font-bold">What is trust, really?</h1>
+<h1 class="text-3xl font-bold">Nå: Dataplattform</h1>
 <div class="gradient-bar"></div>
 
 ::default::
-<div class="flex flex-col items-center mt-8 gap-6">
-  <div class="flex items-center gap-8">
-    <div v-click class="nais-card flex flex-col items-center text-center px-8 py-6" style="min-width: 200px;">
-      <div style="font-size: 2.5rem;">❤️</div>
-      <h3 class="text-lg font-bold mt-3">Intention</h3>
-      <p class="text-sm mt-2" style="color: var(--nais-text-secondary);">Do you want to achieve the same thing as me?</p>
-    </div>
-    <div v-click class="text-3xl font-bold" style="color: var(--nais-text-secondary);">×</div>
-    <div v-click class="nais-card flex flex-col items-center text-center px-8 py-6" style="min-width: 200px;">
-      <div style="font-size: 2.5rem;">🛠️</div>
-      <h3 class="text-lg font-bold mt-3">Skill</h3>
-      <p class="text-sm mt-2" style="color: var(--nais-text-secondary);">Are you able to achieve that?</p>
-    </div>
+<div class="flex flex-col items-center mt-6 gap-3">
+  <div class="flex flex-wrap gap-2 justify-center">
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👩‍💻 Produktteam</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👨‍🔬 Data Scientists</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧑‍🔧 Data Engineers</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">📊 Analytikere</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👔 Ledere</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧮 Controllere</span>
   </div>
+  <div class="flex flex-col items-center gap-3 p-6 rounded-xl border border-dashed border-green-400" style="max-width: 650px;">
+    <div class="flex flex-wrap gap-3 items-center justify-center">
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/metabase" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Metabase</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/googlebigquery" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">BigQuery</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/apacheairflow" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Airflow</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-8 w-8 rounded bg-purple-600 text-white flex items-center justify-center font-bold text-xs">soda</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Soda.io</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/microstrategy" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">MicroStrategy</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/sap" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">SAP BO</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-8 w-8 rounded bg-orange-500 text-white flex items-center justify-center font-bold text-xs">INF</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Informatica</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" class="h-8 w-8 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Tableau</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Oracle</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="h-8 w-8 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">IBM</span>
+      </div>
+    </div>
+    <div class="px-4 py-2 rounded-lg bg-green-100 text-green-800 text-base font-bold mt-2">Dataplattform</div>
   </div>
-
-
-
-
----
-layout: default
----
-
-::default::
-<div class="flex justify-center items-center h-full">
-  <img src="/images/calendar-zoom.svg" style="height: 380px;" />
 </div>
 
 ---
-layout: quote
----
-
-# "I ask because I am curious"
-
----
-layout: quote
----
-
-# "Do you enjoy this stuff?"
-
----
-layout: quote
----
-
-# And fix stuff you should fix.
-
-
----
 layout: default
 ---
 
+<!-- Slide 11: Dataplattform med team -->
+
 ::header::
-<h1 class="text-3xl font-bold">What my message is</h1>
+<h1 class="text-3xl font-bold">Nå: Dataplattform (litt mer håndterbar)</h1>
 <div class="gradient-bar"></div>
 
 ::default::
-<div class="flex justify-center mt-6">
-  <div style="max-width: 700px; color: var(--nais-text-secondary); display: flex; flex-direction: column; gap: 1rem;">
-    <p class="text-lg">Everything you as a leader achieve is an indirect effect. You do not achieve anything directly.</p>
-    <p class="text-lg">Hire smart people and trust them</p>
-    <p class="text-lg">Hire smart people and earn <b>their trust</b> <3 </p>
-
+<div class="flex flex-col items-center mt-6 gap-3">
+  <div class="flex flex-wrap gap-2 justify-center">
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👩‍💻 Produktteam</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👨‍🔬 Data Scientists</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧑‍🔧 Data Engineers</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">📊 Analytikere</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">👔 Ledere</span>
+    <span class="px-2 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium">🧮 Controllere</span>
+  </div>
+  <div class="flex flex-col items-center gap-3 p-6 rounded-xl border border-dashed border-green-400" style="max-width: 650px;">
+    <div class="flex flex-wrap gap-3 items-center justify-center">
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/metabase" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Metabase</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/googlebigquery" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">BigQuery</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/apacheairflow" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Airflow</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-8 w-8 rounded bg-purple-600 text-white flex items-center justify-center font-bold text-xs">soda</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Soda.io</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/microstrategy" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">MicroStrategy</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.simpleicons.org/sap" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">SAP BO</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <div class="h-8 w-8 rounded bg-orange-500 text-white flex items-center justify-center font-bold text-xs">INF</div>
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Informatica</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" class="h-8 w-8 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Tableau</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="h-8 w-8" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">Oracle</span>
+      </div>
+      <div class="flex flex-col items-center gap-1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="h-8 w-8 object-contain" />
+        <span class="text-xs" style="color: var(--nais-text-secondary)">IBM</span>
+      </div>
+    </div>
+    <div class="flex gap-3 mt-2">
+      <div class="px-3 py-1 rounded-lg bg-blue-100 text-blue-800 text-sm font-bold">👥 Arbeidsflater</div>
+      <div class="px-3 py-1 rounded-lg bg-blue-100 text-blue-800 text-sm font-bold">👥 Orkestrering</div>
+      <div class="px-3 py-1 rounded-lg bg-blue-100 text-blue-800 text-sm font-bold">👥 Integrasjon</div>
+      <div class="px-3 py-1 rounded-lg bg-blue-100 text-blue-800 text-sm font-bold">👥 BI</div>
+    </div>
+    <div class="px-4 py-2 rounded-lg bg-green-100 text-green-800 text-base font-bold mt-2">Dataplattform</div>
   </div>
 </div>
 
 ---
-layout: cta
+layout: default
 ---
-<!-- Slide 6: Avslutning -->
+
+<!-- Slide 12: Felles føringer -->
 
 ::header::
-<div class="flex flex-col items-center gap-4">
-  <h1 class="text-4xl font-black">Takk for meg!</h1>
-  <div class="gradient-bar" style="width: 120px;"></div>
-</div>
+<h1 class="text-3xl font-bold">Felles føringer for verktøyvalg</h1>
+<div class="gradient-bar"></div>
 
 ::default::
-<div class="flex flex-col items-center gap-6">
-  <p class="text-lg" style="color: var(--nais-text-secondary);">Please, reach out!</p>
+<div class="flex flex-col items-center mt-12 gap-8">
+  <div class="flex gap-6 items-stretch">
+    <div class="flex flex-col items-center gap-2 p-4 rounded-xl" style="width: 200px;">
+      <div class="text-3xl">🎯</div>
+      <p class="text-sm font-bold text-center flex-1">De skal matche hva vi finner i arbeidsmarkedet</p>
+      <p class="text-xs text-center" style="color: var(--nais-text-secondary)">dbt &gt; Informatica</p>
+    </div>
+    <div class="flex flex-col items-center gap-2 p-4 rounded-xl" style="width: 200px;">
+      <div class="text-3xl">🙌</div>
+      <p class="text-sm font-bold text-center flex-1">De skal være selvbetjente</p>
+      <p class="text-xs text-center" style="color: var(--nais-text-secondary)">Sett opp workstations selv</p>
+    </div>
+    <div class="flex flex-col items-center gap-2 p-4 rounded-xl" style="width: 200px;">
+      <div class="text-3xl">🔄</div>
+      <p class="text-sm font-bold text-center flex-1">De skal være endringsdyktige</p>
+      <p class="text-xs text-center" style="color: var(--nais-text-secondary)">Modulær arkitektur</p>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 13: Innholdsfortegnelse - del 3 -->
+
+::header::
+<h1 class="text-3xl font-bold">Innhold</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-center mt-8">
+  <div class="flex items-center gap-0" style="max-width: 800px; width: 100%;">
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">1</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva er Nav og hvorfor<br/>har vi plattformer?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">2</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan ser<br/>dataplattformen ut?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">3</div>
+      <p class="text-sm font-bold mt-2 text-center">Hva tror vi på?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">4</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan kommer<br/>vi oss dit?</p>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 14: Nåsituasjon: Informatica -->
+
+::header::
+<h1 class="text-3xl font-bold">Nåsituasjon</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-center items-center mt-4">
+  <img src="./images/nasituasjon.png" class="max-h-96 rounded-lg" />
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 15: Dit vi vil -->
+
+::header::
+<h1 class="text-3xl font-bold">Dit vi vil</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-center items-center mt-4">
+  <img src="./images/fremtidsbildet_v2.png" class="max-h-96 rounded-lg" />
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 16: Innholdsfortegnelse - del 4 -->
+
+::header::
+<h1 class="text-3xl font-bold">Innhold</h1>
+<div class="gradient-bar"></div>
+
+::default::
+<div class="flex justify-center mt-8">
+  <div class="flex items-center gap-0" style="max-width: 800px; width: 100%;">
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">1</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva er Nav og hvorfor<br/>har vi plattformer?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">2</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hvordan ser<br/>dataplattformen ut?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1" style="opacity: 0.3;">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">3</div>
+      <p class="text-sm font-semibold mt-2 text-center" style="color: var(--nais-text-secondary)">Hva tror vi p&aring;?</p>
+    </div>
+    <div class="h-1 flex-1 bg-blue-200 rounded -mt-6"></div>
+    <div class="flex flex-col items-center flex-1">
+      <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-lg">4</div>
+      <p class="text-sm font-bold mt-2 text-center">Hvordan kommer<br/>vi oss dit?</p>
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 17: Vis ikke bare prat -->
+
+::default::
+<div class="flex flex-col items-center mt-16">
+  <p class="text-2xl" style="color: var(--nais-text-secondary); max-width: 600px; text-align: center;">
+    Vis frem alternativet, ikke bare prat
+  </p>
+</div>
+
+---
+layout: default
+---
+
+<!-- Slide 18: Å ikke gjøre noe -->
+
+::default::
+<div class="flex flex-col items-center mt-16 gap-8">
+  <p class="text-2xl" style="color: var(--nais-text-secondary); max-width: 600px; text-align: center;">
+    &laquo;&Aring; ikke gj&oslash;re noe er ogs&aring; et valg&raquo;
+  </p>
+  <div class="flex gap-8">
+    <div class="text-3xl">💰</div>
+    <div class="text-3xl">🔒</div>
+    <div class="text-3xl">🛡️</div>
+    <div class="text-3xl">🎓</div>
+    <div class="text-3xl">✨</div>
+  </div>
 </div>
